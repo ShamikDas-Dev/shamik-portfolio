@@ -1,7 +1,7 @@
 export const site = {
   name: "Shamik Das",
   shortName: "shamik",
-  title: "Shamik Das — Developer Portfolio",
+  title: "Shamik Das - Developer Portfolio",
   description:
     "Computer Science & Technology student building software, AI experiments and interactive systems.",
   role: "Computer Science & Technology Student",
