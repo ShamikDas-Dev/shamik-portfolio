@@ -113,6 +113,7 @@ img {
 
 .main {
   flex: 1;
+  padding-top: 67px;
 }
 
 .container {
@@ -133,12 +134,17 @@ img {
 
 /* NAV */
 .nav-header {
-  position: sticky;
-  top: 0;
+  position: fixed;
+  top: clamp(0.5rem, 1.25vw, 0.75rem);
+  left: 50%;
+  width: calc(100% - (2 * var(--pad)));
+  max-width: 1400px;
+  transform: translateX(-50%);
   z-index: 70;
   isolation: isolate;
   background: var(--glass-bg);
-  border-bottom: 1px solid var(--glass-border);
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
   -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(160%);
   backdrop-filter: blur(var(--glass-blur)) saturate(160%);
@@ -1163,6 +1169,10 @@ img {
 }
 
 @media (max-width: 900px) {
+  .nav-header {
+    width: calc(100% - 1rem);
+  }
+
   .nav {
     grid-template-columns: 1fr auto;
   }
@@ -1182,7 +1192,7 @@ img {
   .mobile-menu-layer {
     display: block;
     position: fixed;
-    inset: 3.55rem 0 0;
+    inset: 5.25rem 0 0;
     z-index: 60;
     pointer-events: none;
     opacity: 0;
