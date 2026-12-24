@@ -12,11 +12,20 @@ export const site = {
   githubHandle: "@ShamikDas-Dev",
   linkedin: "https://www.linkedin.com/in/shamik-das-tech/",
   resume: "/resume.pdf",
-  focus: ["AI / ML", "Computer Vision", "Web Development"],
   stack: {
-    languages: ["C", "JavaScript", "Python"],
-    frontend: ["HTML", "CSS", "React", "Tailwind CSS"],
-    tools: ["Git", "GitHub", "VS Code", "Firebase"],
+    programming: ["C", "C++", "Python", "JavaScript"],
+    aiAndMl: ["Machine Learning", "Computer Vision", "MediaPipe", "Hugging Face"],
+    databases: ["MySQL", "Firebase", "Firestore"],
+    webDevelopment: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React.js",
+      "Vite",
+      "Responsive Web Design",
+    ],
+    backendDevelopment: ["FastAPI", "REST APIs", "Firebase"],
+    developmentTools: ["Git", "GitHub", "VS Code", "Vercel", "Netlify"],
   },
 } as const;
 

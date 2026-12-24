@@ -713,17 +713,11 @@ img {
 }
 
 /* STACK */
-.stack-note {
-  margin: 0;
-  max-width: 28rem;
-  color: var(--color-text-secondary);
-  font-size: 0.95rem;
-  text-align: right;
-}
-
 .stack-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
   gap: 1rem;
 }
 
@@ -775,36 +769,6 @@ img {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   color: var(--color-text-secondary);
-}
-
-.focus-row {
-  margin-top: 1.75rem;
-}
-
-.focus-chips {
-  margin-top: 0.85rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.focus-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.55rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid var(--glass-border);
-  background: var(--glass-bg);
-  box-shadow: var(--glass-shadow);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(160%);
-  backdrop-filter: blur(var(--glass-blur)) saturate(160%);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-}
-
-.focus-num {
-  color: var(--color-hero-green);
 }
 
 /* ABOUT PREVIEW */
@@ -1302,11 +1266,15 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .stack-grid {
+    grid-template-rows: none;
+    grid-auto-flow: row;
+  }
+
   .project-list-row {
     grid-template-columns: 1fr;
   }
 
-  .stack-note,
   .footer-meta {
     text-align: left;
     justify-items: start;
@@ -1369,11 +1337,6 @@ img {
     align-items: flex-start;
   }
 
-  .stack-note {
-    text-align: left;
-    max-width: none;
-  }
-
   .project-media {
     border-radius: 1rem;
   }
@@ -1423,7 +1386,6 @@ img {
   .nav-links-mobile,
   .view-toggle,
   .stack-card,
-  .focus-chip,
   .about-facts,
   .email-box,
   .stage-bubble,

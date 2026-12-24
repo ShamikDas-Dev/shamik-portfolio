@@ -4,9 +4,12 @@ import { site } from "@/lib/site";
 import { Reveal } from "@/components/Reveal";
 
 const groups = [
-  { label: "Languages", items: site.stack.languages },
-  { label: "Frontend", items: site.stack.frontend },
-  { label: "Tools", items: site.stack.tools },
+  { label: "Programming", items: site.stack.programming },
+  { label: "AI and ML", items: site.stack.aiAndMl },
+  { label: "Databases", items: site.stack.databases },
+  { label: "Web development", items: site.stack.webDevelopment },
+  { label: "Backend development", items: site.stack.backendDevelopment },
+  { label: "Development tools", items: site.stack.developmentTools },
 ] as const;
 
 export function StackSection() {
@@ -17,7 +20,6 @@ export function StackSection() {
           <h2 id="stack-heading" className="section-label">
             Working Toolset
           </h2>
-          <p className="stack-note">No inflated percentages. Just what is in the workflow right now.</p>
         </header>
       </Reveal>
 
@@ -36,18 +38,6 @@ export function StackSection() {
           </Reveal>
         ))}
       </div>
-
-      <Reveal delay={0.12} className="focus-row">
-        <p className="section-label">Current Focus</p>
-        <div className="focus-chips">
-          {site.focus.map((item, i) => (
-            <span key={item} className="focus-chip">
-              <span className="focus-num">{String(i + 1).padStart(2, "0")}</span>
-              {item}
-            </span>
-          ))}
-        </div>
-      </Reveal>
     </section>
   );
 }
