@@ -29,6 +29,7 @@ export type Project = {
   summary: string;
   cover: string;
   coverTone: string;
+  coverFit?: "contain";
   live?: string;
   github?: string;
   stack: string[];
@@ -36,6 +37,26 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "medscope",
+    name: "MedScope",
+    status: "Research Prototype",
+    categories: "AI · Medical Imaging · Research",
+    statement:
+      "An AI-assisted medical imaging platform for exploring X-ray and knee MRI studies.",
+    summary:
+      "MedScope is a research and educational prototype that routes supported X-rays and knee MRI studies to hosted models, returning findings with confidence scores and optional plain-language explanations. Its outputs are non-diagnostic and are not a substitute for evaluation by a healthcare professional.",
+    cover: "/images/medscope-cover.png",
+    coverTone: "#F8F1E5",
+    coverFit: "contain",
+    github: "https://github.com/ShamikDas-Dev/MedScope",
+    stack: ["React", "Vite", "FastAPI", "Hugging Face", "OpenRouter"],
+    highlights: [
+      "Routes supported X-rays and knee MRI studies to hosted models",
+      "Returns model findings with confidence and probability outputs",
+      "Offers optional plain-language explanations for model results",
+    ],
+  },
   {
     slug: "rigor",
     name: "Rigor",

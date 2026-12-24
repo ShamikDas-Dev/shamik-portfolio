@@ -53,7 +53,7 @@ export function SelectedWork() {
       <div className={clsx("project-list", view === "grid" ? "is-grid" : "is-list")} role="list">
         {projects.map((project, i) => (
           <div key={project.slug} role="listitem" className="project-item">
-            <Reveal delay={i * 0.08} y={36}>
+            <Reveal className="project-reveal" delay={i * 0.08} y={36}>
               <article
                 className={clsx(
                   "project",
@@ -72,7 +72,10 @@ export function SelectedWork() {
                       alt={`${project.name} cover`}
                       width={1200}
                       height={900}
-                      className="project-cover"
+                      className={clsx(
+                        "project-cover",
+                        project.coverFit === "contain" && "project-cover-contain",
+                      )}
                     />
                   </Link>
                 </motion.div>
