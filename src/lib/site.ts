@@ -11,7 +11,7 @@ export const site = {
   github: "https://github.com/ShamikDas-Dev",
   githubHandle: "@ShamikDas-Dev",
   linkedin: "https://www.linkedin.com/in/shamik-das-tech/",
-  resume: "https://www.linkedin.com/in/shamik-das-tech/",
+  resume: "/resume.pdf",
   focus: ["AI / ML", "Computer Vision", "Web Development"],
   stack: {
     languages: ["C", "JavaScript", "Python"],
